@@ -1,0 +1,114 @@
+🎬 Netflix Project
+
+Interface de streaming inspirada na Netflix, feita com HTML, CSS e JavaScript, utilizando dados da TMDB API para exibir filmes, séries e trailers.
+
+⚠️ Observação: Alguns trailers podem não estar disponíveis dependendo do filme ou série (principalmente títulos antigos ou gêneros específicos). O sistema tenta abrir trailers oficiais, teasers ou realiza uma busca automática no YouTube como fallback.
+
+🚀 Funcionalidades
+
+✨ Página inicial com filmes em destaque
+🎥 Visualização de trailers dentro do site
+🔎 Busca por nome de filme ou série
+📺 Lista de séries populares
+🎬 Lista de filmes populares
+👻 Filtragem por gênero (Terror, Comédia, Ação, etc.)
+📱 Interface responsiva (desktop, tablet e celular)
+
+🧠 Como funciona
+
+O projeto consome dados da TMDB API:
+
+Filmes e séries populares
+
+Trailers oficiais
+
+Imagens e posters
+
+Informações adicionais
+
+Quando o usuário clica em um filme:
+
+O sistema busca o trailer oficial (tipo "Trailer")
+
+Se não houver, tenta abrir um teaser
+
+Se ainda não houver, realiza uma busca automática no YouTube
+
+Dessa forma, a maioria dos títulos terá um trailer disponível, mas filmes antigos ou de gêneros específicos podem não ter vídeos oficiais.
+
+🛠 Tecnologias utilizadas
+
+🧱 HTML5 – estrutura da página
+
+🎨 CSS3 – estilização e layout
+
+⚡ JavaScript (Vanilla) – lógica e interação
+
+🎬 TMDB API – dados de filmes e séries
+
+▶️ YouTube Embed – reprodução de trailers
+
+📂 Estrutura do projeto
+Netflix-Project/
+│
+├── index.html          # Estrutura do site
+├── style.css           # Layout e responsividade
+├── filmes.js           # Lógica de busca, renderização e trailers
+└── README.md           # Este arquivo
+🎮 Como usar o projeto
+
+1️⃣ Clone ou baixe o projeto
+
+2️⃣ Abra a pasta do projeto
+
+3️⃣ Abra o arquivo index.html no navegador
+
+Pronto! 🎉 Você já pode navegar, buscar filmes e séries, e assistir trailers.
+
+🔑 API utilizada
+
+The Movie Database (TMDB): https://www.themoviedb.org/
+
+Fornece informações sobre:
+
+Filmes
+
+Séries
+
+Trailers
+
+Gêneros
+
+Posters
+
+🎬 Exemplos de filmes exibidos
+
+A Hora do Pesadelo
+
+Halloween
+
+Matrix
+
+Vingadores
+
+Batman
+
+💡 Melhorias futuras
+
+⭐ Banner principal com filme em destaque
+
+⭐ Carrossel horizontal de categorias
+
+⭐ Sistema de favoritos
+
+⭐ Sistema de login
+
+⭐ Avaliações de filmes
+
+⭐ Página individual para cada filme
+
+👨‍💻 Autor
+
+Desenvolvido para estudo de JavaScript, consumo de APIs e responsividade web.
+
+Feito com 💻 + ☕ + 🎬
